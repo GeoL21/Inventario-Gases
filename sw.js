@@ -9,7 +9,7 @@
  * VERSION para que los celulares renueven la copia.
  *****************************************************************/
 
-const VERSION = 'inv-gases-v22';
+const VERSION = 'inv-gases-v23';
 
 const ARCHIVOS = [
   './',
